@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
+     aria-label="Placeholder flyer: Saturday Farmers Market at Pawnee Green">
+  <title>Saturday Farmers Market — placeholder flyer</title>
+  <rect width="600" height="800" fill="#245018"/>
+  
+      <g opacity="0.22" transform="rotate(-18 300 400)">
+        <rect x="-80" y="40" width="760" height="18" fill="#ffe36a"/>
+        <rect x="-80" y="90" width="760" height="18" fill="#f7ffe8"/>
+        <rect x="-80" y="140" width="760" height="18" fill="#ffe36a"/>
+        <rect x="-80" y="620" width="760" height="28" fill="#ffe36a"/>
+        <rect x="-80" y="670" width="760" height="18" fill="#f7ffe8"/>
+      </g>
+    
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#f7ffe8" stroke-width="2" opacity="0.45"/>
+  <text x="48" y="80" fill="#ffe36a" font-family="Georgia, 'Times New Roman', serif"
+        font-size="18" font-weight="700" letter-spacing="4">MARKETS</text>
+  <text x="48" y="118" fill="#f7ffe8" font-family="Georgia, 'Times New Roman', serif"
+        font-size="16" letter-spacing="3" opacity="0.75">PLACEHOLDER</text>
+  <text fill="#f7ffe8" font-family="Georgia, 'Times New Roman', serif"
+        font-size="86" font-weight="700"><tspan x="48" y="249">Saturday</tspan><tspan x="48" dy="94">Farmers</tspan><tspan x="48" dy="94">Market</tspan></text>
+  <line x1="48" y1="620" x2="200" y2="620" stroke="#ffe36a" stroke-width="4"/>
+  <text x="48" y="662" fill="#f7ffe8" font-family="Georgia, 'Times New Roman', serif"
+        font-size="28">Pawnee Green</text>
+  <text x="48" y="704" fill="#ffe36a" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" letter-spacing="1">Sat 5 Dec</text>
+</svg>

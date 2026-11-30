@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
+     aria-label="Placeholder flyer: Chamber Breakfast at Civic Center">
+  <title>Chamber Breakfast — placeholder flyer</title>
+  <rect width="600" height="800" fill="#1a2744"/>
+  
+      <rect x="420" y="40" width="140" height="140" fill="#e2b15a" opacity="0.9"/>
+      <rect x="40" y="620" width="110" height="110" fill="#e2b15a" opacity="0.35"/>
+      <rect x="160" y="680" width="60" height="60" fill="#f4efe4" opacity="0.2"/>
+    
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#f4efe4" stroke-width="2" opacity="0.45"/>
+  <text x="48" y="80" fill="#e2b15a" font-family="Georgia, 'Times New Roman', serif"
+        font-size="18" font-weight="700" letter-spacing="4">BUSINESS BREAKFASTS</text>
+  <text x="48" y="118" fill="#f4efe4" font-family="Georgia, 'Times New Roman', serif"
+        font-size="16" letter-spacing="3" opacity="0.75">PLACEHOLDER</text>
+  <text fill="#f4efe4" font-family="Georgia, 'Times New Roman', serif"
+        font-size="72" font-weight="700"><tspan x="48" y="310">Chamber</tspan><tspan x="48" dy="80">Breakfast</tspan></text>
+  <line x1="48" y1="620" x2="200" y2="620" stroke="#e2b15a" stroke-width="4"/>
+  <text x="48" y="662" fill="#f4efe4" font-family="Georgia, 'Times New Roman', serif"
+        font-size="28">Civic Center</text>
+  <text x="48" y="704" fill="#e2b15a" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" letter-spacing="1">Tue 1 Dec</text>
+</svg>

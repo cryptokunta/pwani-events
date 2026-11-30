@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>This week in Pawnee — 30 Nov – 6 Dec 2026 · social events</title>
+  <meta name="description" content="A weekly digest of social events in Pawnee: run clubs, tech meetups, food pop-ups, arts, networking, breakfasts, workshops and markets. Music and nightlife are out of scope.">
+  <meta name="theme-color" content="#f3eee4">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph / social placeholders: update url and image when the live Pages URL is known. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="This week in Pawnee — 30 Nov – 6 Dec 2026">
+  <meta property="og:description" content="Weekly social-events digest: run clubs, meetups, food pop-ups, arts, markets. Not clubs or nightlife.">
+  <meta property="og:url" content="https://example.com/pawnee-events/">
+  <meta property="og:image" content="assets/flyers/saturday-farmers-market.svg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#events">Skip to events</a>
+
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead-meta">
+        <p class="kicker">Weekly social digest</p>
+        <p class="week-range"><time datetime="2026-11-30" data-week>30 Nov – 6 Dec 2026</time></p>
+      </div>
+      <h1><span>This week in</span> <span data-city>Pawnee</span></h1>
+      <p class="scope">Social events that aren’t clubs — run clubs, meetups, food pop-ups, arts, networking, breakfasts, workshops and markets. Music and nightlife are out of scope.</p>
+    </div>
+  </header>
+
+  <aside class="callout" aria-labelledby="submit-heading">
+    <div class="wrap">
+      <div>
+        <h2 id="submit-heading">Submit your event — it’s free</h2>
+        <p>Send the name, venue, date and a flyer. Cutoff is Wednesday for Friday’s edition.</p>
+      </div>
+      <a id="submit-link" href="mailto:submit@example.com?subject=Event%20submission%20(Pawnee%20Events)">Email a submission</a>
+    </div>
+  </aside>
+
+  <div class="nav-wrap">
+    <div class="wrap">
+      <nav id="category-nav" aria-label="Event categories"></nav>
+    </div>
+  </div>
+
+  <main id="events" class="wrap">
+    <!-- Event cards are rendered from js/events.js -->
+  </main>
+
+  <noscript>
+    <p class="noscript">This digest is drawn from <code>js/events.js</code>. Turn on JavaScript to see this week’s flyers, or open that file directly.</p>
+  </noscript>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Pawnee Events is a weekly, flyer-first digest of in-person social events. Placeholder listings in this scaffold are sample data only.</p>
+      <p>Edition <span data-week>30 Nov – 6 Dec 2026</span>. Music, nightlife and club nights are not listed.</p>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-panel">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close flyer">&times;</button>
+      <figure>
+        <img id="lightbox-image" alt="">
+        <figcaption>
+          <h2 id="lightbox-title"></h2>
+          <p id="lightbox-venue"></p>
+        </figcaption>
+      </figure>
+    </div>
+  </dialog>
+
+  <script src="js/events.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

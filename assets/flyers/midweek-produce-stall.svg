@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
+     aria-label="Placeholder flyer: Midweek Produce Stall at Harvest Square">
+  <title>Midweek Produce Stall — placeholder flyer</title>
+  <rect width="600" height="800" fill="#1d3b1a"/>
+  
+      <circle cx="520" cy="680" r="160" fill="#f0d24a" opacity="0.28"/>
+      <circle cx="70" cy="90" r="70" fill="#f0d24a" opacity="0.55"/>
+      <circle cx="140" cy="60" r="24" fill="#f3f8e4" opacity="0.3"/>
+    
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#f3f8e4" stroke-width="2" opacity="0.45"/>
+  <text x="48" y="80" fill="#f0d24a" font-family="Georgia, 'Times New Roman', serif"
+        font-size="18" font-weight="700" letter-spacing="4">MARKETS</text>
+  <text x="48" y="118" fill="#f3f8e4" font-family="Georgia, 'Times New Roman', serif"
+        font-size="16" letter-spacing="3" opacity="0.75">PLACEHOLDER</text>
+  <text fill="#f3f8e4" font-family="Georgia, 'Times New Roman', serif"
+        font-size="62" font-weight="700"><tspan x="48" y="320">Midweek</tspan><tspan x="48" dy="70">Produce Stall</tspan></text>
+  <line x1="48" y1="620" x2="200" y2="620" stroke="#f0d24a" stroke-width="4"/>
+  <text x="48" y="662" fill="#f3f8e4" font-family="Georgia, 'Times New Roman', serif"
+        font-size="28">Harvest Square</text>
+  <text x="48" y="704" fill="#f0d24a" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" letter-spacing="1">Wed 2 Dec</text>
+</svg>

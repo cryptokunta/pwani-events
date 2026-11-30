@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
+     aria-label="Placeholder flyer: Newcomers Coffee at Town Hall Foyer">
+  <title>Newcomers Coffee — placeholder flyer</title>
+  <rect width="600" height="800" fill="#0f3d3a"/>
+  
+      <circle cx="520" cy="680" r="160" fill="#7ee0c8" opacity="0.28"/>
+      <circle cx="70" cy="90" r="70" fill="#7ee0c8" opacity="0.55"/>
+      <circle cx="140" cy="60" r="24" fill="#e8faf4" opacity="0.3"/>
+    
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#e8faf4" stroke-width="2" opacity="0.45"/>
+  <text x="48" y="80" fill="#7ee0c8" font-family="Georgia, 'Times New Roman', serif"
+        font-size="18" font-weight="700" letter-spacing="4">NETWORKING</text>
+  <text x="48" y="118" fill="#e8faf4" font-family="Georgia, 'Times New Roman', serif"
+        font-size="16" letter-spacing="3" opacity="0.75">PLACEHOLDER</text>
+  <text fill="#e8faf4" font-family="Georgia, 'Times New Roman', serif"
+        font-size="62" font-weight="700"><tspan x="48" y="355">Newcomers Coffee</tspan></text>
+  <line x1="48" y1="620" x2="200" y2="620" stroke="#7ee0c8" stroke-width="4"/>
+  <text x="48" y="662" fill="#e8faf4" font-family="Georgia, 'Times New Roman', serif"
+        font-size="28">Town Hall Foyer</text>
+  <text x="48" y="704" fill="#7ee0c8" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" letter-spacing="1">Mon 30 Nov</text>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
+     aria-label="Placeholder flyer: Sourdough Stall at West Market">
+  <title>Sourdough Stall — placeholder flyer</title>
+  <rect width="600" height="800" fill="#5c3a1e"/>
+  
+      <g opacity="0.22" transform="rotate(-18 300 400)">
+        <rect x="-80" y="40" width="760" height="18" fill="#f0c27a"/>
+        <rect x="-80" y="90" width="760" height="18" fill="#fff6e6"/>
+        <rect x="-80" y="140" width="760" height="18" fill="#f0c27a"/>
+        <rect x="-80" y="620" width="760" height="28" fill="#f0c27a"/>
+        <rect x="-80" y="670" width="760" height="18" fill="#fff6e6"/>
+      </g>
+    
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#fff6e6" stroke-width="2" opacity="0.45"/>
+  <text x="48" y="80" fill="#f0c27a" font-family="Georgia, 'Times New Roman', serif"
+        font-size="18" font-weight="700" letter-spacing="4">FOOD POP-UPS</text>
+  <text x="48" y="118" fill="#fff6e6" font-family="Georgia, 'Times New Roman', serif"
+        font-size="16" letter-spacing="3" opacity="0.75">PLACEHOLDER</text>
+  <text fill="#fff6e6" font-family="Georgia, 'Times New Roman', serif"
+        font-size="62" font-weight="700"><tspan x="48" y="355">Sourdough Stall</tspan></text>
+  <line x1="48" y1="620" x2="200" y2="620" stroke="#f0c27a" stroke-width="4"/>
+  <text x="48" y="662" fill="#fff6e6" font-family="Georgia, 'Times New Roman', serif"
+        font-size="28">West Market</text>
+  <text x="48" y="704" fill="#f0c27a" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" letter-spacing="1">Sat 5 Dec</text>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
+     aria-label="Placeholder flyer: Frontend Friday at Pawnee Library Lab">
+  <title>Frontend Friday — placeholder flyer</title>
+  <rect width="600" height="800" fill="#10283a"/>
+  
+      <path d="M-40 520 Q300 220 640 520" fill="none" stroke="#5ce1c5" stroke-width="28" opacity="0.8"/>
+      <path d="M-40 580 Q300 300 640 580" fill="none" stroke="#e6f7ff" stroke-width="6" opacity="0.25"/>
+    
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#e6f7ff" stroke-width="2" opacity="0.45"/>
+  <text x="48" y="80" fill="#5ce1c5" font-family="Georgia, 'Times New Roman', serif"
+        font-size="18" font-weight="700" letter-spacing="4">TECH MEETUPS</text>
+  <text x="48" y="118" fill="#e6f7ff" font-family="Georgia, 'Times New Roman', serif"
+        font-size="16" letter-spacing="3" opacity="0.75">PLACEHOLDER</text>
+  <text fill="#e6f7ff" font-family="Georgia, 'Times New Roman', serif"
+        font-size="62" font-weight="700"><tspan x="48" y="355">Frontend Friday</tspan></text>
+  <line x1="48" y1="620" x2="200" y2="620" stroke="#5ce1c5" stroke-width="4"/>
+  <text x="48" y="662" fill="#e6f7ff" font-family="Georgia, 'Times New Roman', serif"
+        font-size="28">Pawnee Library Lab</text>
+  <text x="48" y="704" fill="#5ce1c5" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" letter-spacing="1">Fri 4 Dec</text>
+</svg>

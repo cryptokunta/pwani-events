@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
+     aria-label="Placeholder flyer: Sunrise 5K at Riverfront Trail">
+  <title>Sunrise 5K — placeholder flyer</title>
+  <rect width="600" height="800" fill="#143d2e"/>
+  
+      <circle cx="480" cy="140" r="120" fill="none" stroke="#d6ff4a" stroke-width="18" opacity="0.85"/>
+      <circle cx="480" cy="140" r="70" fill="none" stroke="#eaf6c9" stroke-width="6" opacity="0.35"/>
+      <circle cx="80" cy="720" r="90" fill="#d6ff4a" opacity="0.25"/>
+    
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#eaf6c9" stroke-width="2" opacity="0.45"/>
+  <text x="48" y="80" fill="#d6ff4a" font-family="Georgia, 'Times New Roman', serif"
+        font-size="18" font-weight="700" letter-spacing="4">RUN CLUBS</text>
+  <text x="48" y="118" fill="#eaf6c9" font-family="Georgia, 'Times New Roman', serif"
+        font-size="16" letter-spacing="3" opacity="0.75">PLACEHOLDER</text>
+  <text fill="#eaf6c9" font-family="Georgia, 'Times New Roman', serif"
+        font-size="72" font-weight="700"><tspan x="48" y="350">Sunrise 5K</tspan></text>
+  <line x1="48" y1="620" x2="200" y2="620" stroke="#d6ff4a" stroke-width="4"/>
+  <text x="48" y="662" fill="#eaf6c9" font-family="Georgia, 'Times New Roman', serif"
+        font-size="28">Riverfront Trail</text>
+  <text x="48" y="704" fill="#d6ff4a" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" letter-spacing="1">Tue 1 Dec</text>
+</svg>

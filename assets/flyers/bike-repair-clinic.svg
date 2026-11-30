@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
+     aria-label="Placeholder flyer: Bike Repair Clinic at Cycle Shed">
+  <title>Bike Repair Clinic — placeholder flyer</title>
+  <rect width="600" height="800" fill="#4a1f14"/>
+  
+      <circle cx="480" cy="140" r="120" fill="none" stroke="#ffb070" stroke-width="18" opacity="0.85"/>
+      <circle cx="480" cy="140" r="70" fill="none" stroke="#fff1e6" stroke-width="6" opacity="0.35"/>
+      <circle cx="80" cy="720" r="90" fill="#ffb070" opacity="0.25"/>
+    
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#fff1e6" stroke-width="2" opacity="0.45"/>
+  <text x="48" y="80" fill="#ffb070" font-family="Georgia, 'Times New Roman', serif"
+        font-size="18" font-weight="700" letter-spacing="4">WORKSHOPS</text>
+  <text x="48" y="118" fill="#fff1e6" font-family="Georgia, 'Times New Roman', serif"
+        font-size="16" letter-spacing="3" opacity="0.75">PLACEHOLDER</text>
+  <text fill="#fff1e6" font-family="Georgia, 'Times New Roman', serif"
+        font-size="72" font-weight="700"><tspan x="48" y="310">Bike Repair</tspan><tspan x="48" dy="80">Clinic</tspan></text>
+  <line x1="48" y1="620" x2="200" y2="620" stroke="#ffb070" stroke-width="4"/>
+  <text x="48" y="662" fill="#fff1e6" font-family="Georgia, 'Times New Roman', serif"
+        font-size="28">Cycle Shed</text>
+  <text x="48" y="704" fill="#ffb070" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" letter-spacing="1">Sat 5 Dec</text>
+</svg>

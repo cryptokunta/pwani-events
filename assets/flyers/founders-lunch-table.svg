@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
+     aria-label="Placeholder flyer: Founders Lunch Table at The Commons">
+  <title>Founders Lunch Table — placeholder flyer</title>
+  <rect width="600" height="800" fill="#163348"/>
+  
+      <g opacity="0.22" transform="rotate(-18 300 400)">
+        <rect x="-80" y="40" width="760" height="18" fill="#f0b429"/>
+        <rect x="-80" y="90" width="760" height="18" fill="#edf6ff"/>
+        <rect x="-80" y="140" width="760" height="18" fill="#f0b429"/>
+        <rect x="-80" y="620" width="760" height="28" fill="#f0b429"/>
+        <rect x="-80" y="670" width="760" height="18" fill="#edf6ff"/>
+      </g>
+    
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#edf6ff" stroke-width="2" opacity="0.45"/>
+  <text x="48" y="80" fill="#f0b429" font-family="Georgia, 'Times New Roman', serif"
+        font-size="18" font-weight="700" letter-spacing="4">NETWORKING</text>
+  <text x="48" y="118" fill="#edf6ff" font-family="Georgia, 'Times New Roman', serif"
+        font-size="16" letter-spacing="3" opacity="0.75">PLACEHOLDER</text>
+  <text fill="#edf6ff" font-family="Georgia, 'Times New Roman', serif"
+        font-size="72" font-weight="700"><tspan x="48" y="310">Founders</tspan><tspan x="48" dy="80">Lunch Table</tspan></text>
+  <line x1="48" y1="620" x2="200" y2="620" stroke="#f0b429" stroke-width="4"/>
+  <text x="48" y="662" fill="#edf6ff" font-family="Georgia, 'Times New Roman', serif"
+        font-size="28">The Commons</text>
+  <text x="48" y="704" fill="#f0b429" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" letter-spacing="1">Thu 3 Dec</text>
+</svg>

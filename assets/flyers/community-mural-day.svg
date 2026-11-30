@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
+     aria-label="Placeholder flyer: Community Mural Day at South Wall">
+  <title>Community Mural Day — placeholder flyer</title>
+  <rect width="600" height="800" fill="#6a1f3a"/>
+  
+      <path d="M-40 520 Q300 220 640 520" fill="none" stroke="#ff9e6b" stroke-width="28" opacity="0.8"/>
+      <path d="M-40 580 Q300 300 640 580" fill="none" stroke="#fff0ea" stroke-width="6" opacity="0.25"/>
+    
+  <rect x="24" y="24" width="552" height="752" fill="none" stroke="#fff0ea" stroke-width="2" opacity="0.45"/>
+  <text x="48" y="80" fill="#ff9e6b" font-family="Georgia, 'Times New Roman', serif"
+        font-size="18" font-weight="700" letter-spacing="4">ARTS</text>
+  <text x="48" y="118" fill="#fff0ea" font-family="Georgia, 'Times New Roman', serif"
+        font-size="16" letter-spacing="3" opacity="0.75">PLACEHOLDER</text>
+  <text fill="#fff0ea" font-family="Georgia, 'Times New Roman', serif"
+        font-size="72" font-weight="700"><tspan x="48" y="310">Community</tspan><tspan x="48" dy="80">Mural Day</tspan></text>
+  <line x1="48" y1="620" x2="200" y2="620" stroke="#ff9e6b" stroke-width="4"/>
+  <text x="48" y="662" fill="#fff0ea" font-family="Georgia, 'Times New Roman', serif"
+        font-size="28">South Wall</text>
+  <text x="48" y="704" fill="#ff9e6b" font-family="Georgia, 'Times New Roman', serif"
+        font-size="22" letter-spacing="1">Sat 5 Dec</text>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "events": [
+    {"id": "sat-farmers-market", "date": "2026-12-05", "venue": "Pawnee Green", "title": "Saturday Farmers Market", "area": "Pawnee", "time": "From 8 am", "category": "market"},
+    {"id": "fri-night-market-tacos", "date": "2026-12-04", "venue": "Harvest Square", "title": "Night Market Tacos", "area": "Pawnee", "time": "6 pm - 10 pm", "category": "food"},
+    {"id": "sun-craft-fair", "date": "2026-12-06", "venue": "Town Hall Lawn", "title": "Craft Fair", "area": "Pawnee", "time": "10 am - 4 pm", "category": "market"},
+    {"id": "sat-bike-repair", "date": "2026-12-05", "venue": "Cycle Shed", "title": "Bike Repair Clinic", "area": "Pawnee", "category": "workshop"}
+  ]
+}

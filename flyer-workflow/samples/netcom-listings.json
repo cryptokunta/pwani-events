@@ -1,0 +1,9 @@
+{
+  "supplied_by": "Net&Com (sample)",
+  "listings": [
+    {"id": "fri-night-market", "date": "04/12/2026", "venue": "Harvest Square", "title": "Night Market Tacos", "category": "food", "image_url": "fixtures/market-poster.jpg", "source": "web"},
+    {"date": "2026-12-06", "venue": "Lot 12 Courtyard", "title": "Community Potluck", "category": "community", "page_url": "fixtures/event-page.html", "source": "web"},
+    {"date": "2026-12-05", "venue": "Cycle Shed", "title": "Bike Repair Clinic", "category": "workshop", "post_url": "https://www.facebook.com/groups/example/posts/456", "flyer_url": "fixtures/mural-poster.jpg", "source": "facebook-group"},
+    {"date": "2026-12-04", "venue": "Tapas Gold Nyali", "title": "Electric Friday", "category": "nightlife", "image_url": "fixtures/market-poster.jpg", "source": "facebook-group"}
+  ]
+}

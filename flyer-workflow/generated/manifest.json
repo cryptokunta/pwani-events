@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sat-farmers-market",
+    "date": "2026-12-05",
+    "venue": "Pawnee Green",
+    "title": "Saturday Farmers Market",
+    "file": "generated/sat-farmers-market.jpg",
+    "label": "SAMPLE",
+    "backend": "local",
+    "site_path": "flyers/2026-12/sat/sat-farmers-market.jpg"
+  },
+  {
+    "id": "fri-night-market-tacos",
+    "date": "2026-12-04",
+    "venue": "Harvest Square",
+    "title": "Night Market Tacos",
+    "file": "generated/fri-night-market-tacos.jpg",
+    "label": "SAMPLE",
+    "backend": "local",
+    "site_path": "flyers/2026-12/fri/fri-night-market-tacos.jpg"
+  },
+  {
+    "id": "sun-craft-fair",
+    "date": "2026-12-06",
+    "venue": "Town Hall Lawn",
+    "title": "Craft Fair",
+    "file": "generated/sun-craft-fair.jpg",
+    "label": "SAMPLE",
+    "backend": "local",
+    "site_path": "flyers/2026-12/sun/sun-craft-fair.jpg"
+  },
+  {
+    "id": "sat-bike-repair",
+    "date": "2026-12-05",
+    "venue": "Cycle Shed",
+    "title": "Bike Repair Clinic",
+    "file": "generated/sat-bike-repair.jpg",
+    "label": "SAMPLE",
+    "backend": "local",
+    "site_path": "flyers/2026-12/sat/sat-bike-repair.jpg"
+  }
+]

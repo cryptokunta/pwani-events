@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
-     aria-label="Placeholder flyer: Poetry Afternoon at Pawnee Library">
+     aria-label="Placeholder flyer: Poetry Afternoon at Pwani Library">
   <title>Poetry Afternoon — placeholder flyer</title>
   <rect width="600" height="800" fill="#1c2c4a"/>
   
@@ -17,7 +17,7 @@
         font-size="62" font-weight="700"><tspan x="48" y="355">Poetry Afternoon</tspan></text>
   <line x1="48" y1="620" x2="200" y2="620" stroke="#9ad7ff" stroke-width="4"/>
   <text x="48" y="662" fill="#eef4ff" font-family="Georgia, 'Times New Roman', serif"
-        font-size="28">Pawnee Library</text>
+        font-size="28">Pwani Library</text>
   <text x="48" y="704" fill="#9ad7ff" font-family="Georgia, 'Times New Roman', serif"
         font-size="22" letter-spacing="1">Sun 6 Dec</text>
 </svg>

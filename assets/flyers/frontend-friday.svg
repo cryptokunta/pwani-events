@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
-     aria-label="Placeholder flyer: Frontend Friday at Pawnee Library Lab">
+     aria-label="Placeholder flyer: Frontend Friday at Pwani Library Lab">
   <title>Frontend Friday — placeholder flyer</title>
   <rect width="600" height="800" fill="#10283a"/>
   
@@ -16,7 +16,7 @@
         font-size="62" font-weight="700"><tspan x="48" y="355">Frontend Friday</tspan></text>
   <line x1="48" y1="620" x2="200" y2="620" stroke="#5ce1c5" stroke-width="4"/>
   <text x="48" y="662" fill="#e6f7ff" font-family="Georgia, 'Times New Roman', serif"
-        font-size="28">Pawnee Library Lab</text>
+        font-size="28">Pwani Library Lab</text>
   <text x="48" y="704" fill="#5ce1c5" font-family="Georgia, 'Times New Roman', serif"
         font-size="22" letter-spacing="1">Fri 4 Dec</text>
 </svg>

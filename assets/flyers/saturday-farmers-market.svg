@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
-     aria-label="Placeholder flyer: Saturday Farmers Market at Pawnee Green">
+     aria-label="Placeholder flyer: Saturday Farmers Market at Pwani Green">
   <title>Saturday Farmers Market — placeholder flyer</title>
   <rect width="600" height="800" fill="#245018"/>
   
@@ -21,7 +21,7 @@
         font-size="86" font-weight="700"><tspan x="48" y="249">Saturday</tspan><tspan x="48" dy="94">Farmers</tspan><tspan x="48" dy="94">Market</tspan></text>
   <line x1="48" y1="620" x2="200" y2="620" stroke="#ffe36a" stroke-width="4"/>
   <text x="48" y="662" fill="#f7ffe8" font-family="Georgia, 'Times New Roman', serif"
-        font-size="28">Pawnee Green</text>
+        font-size="28">Pwani Green</text>
   <text x="48" y="704" fill="#ffe36a" font-family="Georgia, 'Times New Roman', serif"
         font-size="22" letter-spacing="1">Sat 5 Dec</text>
 </svg>

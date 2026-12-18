@@ -1,4 +1,4 @@
-# Pwani Events (repo: pawnee-events)
+# Pwani Events (repo: pwani-events)
 
 A one-page flyer board of **social events that aren't clubs** on the Kenyan coast, laid out like a dense coastal events directory: black header with a free-to-post line, an "All Events At A Glance" directory, then a flyer dump grouped by **Friday, Saturday and Sunday**. Each event shows the venue, a short title and a clickable flyer. Plain HTML and a small CSS file, no JavaScript, no web fonts.
 
@@ -18,9 +18,9 @@ A one-page flyer board of **social events that aren't clubs** on the Kenyan coas
 
 All listings are placeholders from the scaffold sample data and are marked *(placeholder)*.
 
-- Friday 4th December: Pawnee Library Lab (Frontend Friday), Harvest Square (Night Market Tacos), Lot 12 (Small Business Roundtable)
-- Saturday 5th December: Pawnee Park (Weekend Long Run), West Market (Sourdough Stall), South Wall (Community Mural Day), Cycle Shed (Bike Repair Clinic), Pawnee Green (Saturday Farmers Market)
-- Sunday 6th December: Lot 12 Courtyard (Community Potluck), Pawnee Library (Poetry Afternoon), Warehouse 7 (Zine-making Workshop), Town Hall Lawn (Craft Fair)
+- Friday 4th December: Pwani Library Lab (Frontend Friday), Harvest Square (Night Market Tacos), Lot 12 (Small Business Roundtable)
+- Saturday 5th December: Pwani Park (Weekend Long Run), West Market (Sourdough Stall), South Wall (Community Mural Day), Cycle Shed (Bike Repair Clinic), Pwani Green (Saturday Farmers Market)
+- Sunday 6th December: Lot 12 Courtyard (Community Potluck), Pwani Library (Poetry Afternoon), Warehouse 7 (Zine-making Workshop), Town Hall Lawn (Craft Fair)
 
 ## Local preview
 

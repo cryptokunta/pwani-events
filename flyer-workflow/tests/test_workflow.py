@@ -60,7 +60,7 @@ class Rules(unittest.TestCase):
         self.assertTrue(sf.is_social({"category": "market", "venue": "Club Road Market", "title": ""}))
         self.assertFalse(sf.is_social({"category": "nightlife", "venue": "X", "title": "Y"}))
         self.assertFalse(sf.is_social({"category": "", "venue": "Tapas Gold", "title": "Electric Friday DJ Celina"}))
-        self.assertTrue(sf.is_social({"category": "", "venue": "Pawnee Library", "title": "Poetry Afternoon"}))
+        self.assertTrue(sf.is_social({"category": "", "venue": "Pwani Library", "title": "Poetry Afternoon"}))
 
     def test_facebook_detection(self):
         self.assertTrue(sf.is_facebook("https://www.facebook.com/groups/x/posts/1"))
@@ -109,9 +109,9 @@ class Generator(unittest.TestCase):
         self.assertEqual([r["venue"] for r in rows], ["B"])
 
     def test_prompt_contains_details(self):
-        p = gf.build_prompt({"date": "2026-12-05", "venue": "Pawnee Green", "title": "Saturday Farmers Market",
+        p = gf.build_prompt({"date": "2026-12-05", "venue": "Pwani Green", "title": "Saturday Farmers Market",
                              "time": "From 8 am"})
-        for bit in ("PAWNEE GREEN", "SATURDAY FARMERS MARKET", "SATURDAY 5TH DECEMBER", "From 8 am", "SAMPLE"):
+        for bit in ("PWANI GREEN", "SATURDAY FARMERS MARKET", "SATURDAY 5TH DECEMBER", "From 8 am", "SAMPLE"):
             self.assertIn(bit, p)
 
     def test_ordinals(self):

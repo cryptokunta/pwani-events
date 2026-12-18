@@ -1,6 +1,6 @@
 id,date,venue,title,category,page_url,image_url,source,notes
-sat-farmers-market,2026-12-05,Pawnee Green,Saturday Farmers Market,market,,fixtures/market-poster.jpg,web,sample row with a direct image URL
-sun-poetry,2026-12-06,Pawnee Library,Poetry Afternoon,arts,fixtures/event-page.html,,web,sample row with an event page; og:image is used
+sat-farmers-market,2026-12-05,Pwani Green,Saturday Farmers Market,market,,fixtures/market-poster.jpg,web,sample row with a direct image URL
+sun-poetry,2026-12-06,Pwani Library,Poetry Afternoon,arts,fixtures/event-page.html,,web,sample row with an event page; og:image is used
 sat-mural,2026-12-05,South Wall,Community Mural Day,arts,,fixtures/mural-poster.jpg,facebook-group,sample Facebook group post; image URL supplied by Net&Com
 sun-fb-no-image,2026-12-06,Town Hall Lawn,Craft Fair,market,https://www.facebook.com/groups/example/posts/123,,facebook-group,no image URL: recorded as needs_image_url and skipped
 thu-club-night,2026-12-03,Club Golden Gate Mtwapa,Bango Dera Night,nightlife,,fixtures/market-poster.jpg,web,club listing: dropped (social events only)

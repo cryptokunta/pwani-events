@@ -1,14 +1,14 @@
-/* Pawnee Events — weekly digest data.
+/* Pwani Events — weekly digest data.
  * Edit this file to change the city, week range, and event list.
  * Loaded as a script (not fetch) so the page also works from file://.
  */
-window.PAWNEE = {
-  city: "Pawnee",
+window.PWANI = {
+  city: "Pwani",
   weekLabel: "30 Nov – 6 Dec 2026",
   weekStart: "2026-11-30",
   weekEnd: "2026-12-06",
   isoWeek: "2026-W49",
-  submitMailto: "mailto:submit@example.com?subject=Event%20submission%20(Pawnee%20Events)",
+  submitMailto: "mailto:submit@example.com?subject=Event%20submission%20(Pwani%20Events)",
   categories: [
     { id: "run-clubs", label: "Run Clubs" },
     { id: "tech-meetups", label: "Tech Meetups" },
@@ -33,12 +33,12 @@ window.PAWNEE = {
     {
       id: "weekend-long-run",
       name: "Weekend Long Run",
-      venue: "Pawnee Park",
+      venue: "Pwani Park",
       date: "2026-12-05",
       category: "run-clubs",
       flyer: "assets/flyers/weekend-long-run.svg",
       placeholder: true,
-      alt: "Placeholder flyer for Weekend Long Run at Pawnee Park, Saturday 5 December"
+      alt: "Placeholder flyer for Weekend Long Run at Pwani Park, Saturday 5 December"
     },
     {
       id: "civic-tech-open-hours",
@@ -63,12 +63,12 @@ window.PAWNEE = {
     {
       id: "frontend-friday",
       name: "Frontend Friday",
-      venue: "Pawnee Library Lab",
+      venue: "Pwani Library Lab",
       date: "2026-12-04",
       category: "tech-meetups",
       flyer: "assets/flyers/frontend-friday.svg",
       placeholder: true,
-      alt: "Placeholder flyer for Frontend Friday at Pawnee Library Lab, Friday 4 December"
+      alt: "Placeholder flyer for Frontend Friday at Pwani Library Lab, Friday 4 December"
     },
     {
       id: "night-market-tacos",
@@ -123,12 +123,12 @@ window.PAWNEE = {
     {
       id: "poetry-afternoon",
       name: "Poetry Afternoon",
-      venue: "Pawnee Library",
+      venue: "Pwani Library",
       date: "2026-12-06",
       category: "arts",
       flyer: "assets/flyers/poetry-afternoon.svg",
       placeholder: true,
-      alt: "Placeholder flyer for Poetry Afternoon at Pawnee Library, Sunday 6 December"
+      alt: "Placeholder flyer for Poetry Afternoon at Pwani Library, Sunday 6 December"
     },
     {
       id: "newcomers-coffee",
@@ -213,12 +213,12 @@ window.PAWNEE = {
     {
       id: "saturday-farmers-market",
       name: "Saturday Farmers Market",
-      venue: "Pawnee Green",
+      venue: "Pwani Green",
       date: "2026-12-05",
       category: "markets",
       flyer: "assets/flyers/saturday-farmers-market.svg",
       placeholder: true,
-      alt: "Placeholder flyer for Saturday Farmers Market at Pawnee Green, Saturday 5 December"
+      alt: "Placeholder flyer for Saturday Farmers Market at Pwani Green, Saturday 5 December"
     },
     {
       id: "craft-fair",

@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var data = window.PAWNEE;
+  var data = window.PWANI;
   if (!data) {
     return;
   }

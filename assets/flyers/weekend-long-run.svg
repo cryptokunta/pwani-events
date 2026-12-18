@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img"
-     aria-label="Placeholder flyer: Weekend Long Run at Pawnee Park">
+     aria-label="Placeholder flyer: Weekend Long Run at Pwani Park">
   <title>Weekend Long Run — placeholder flyer</title>
   <rect width="600" height="800" fill="#0f2a22"/>
   
@@ -21,7 +21,7 @@
         font-size="62" font-weight="700"><tspan x="48" y="355">Weekend Long Run</tspan></text>
   <line x1="48" y1="620" x2="200" y2="620" stroke="#7ad0a5" stroke-width="4"/>
   <text x="48" y="662" fill="#f3f0e4" font-family="Georgia, 'Times New Roman', serif"
-        font-size="28">Pawnee Park</text>
+        font-size="28">Pwani Park</text>
   <text x="48" y="704" fill="#7ad0a5" font-family="Georgia, 'Times New Roman', serif"
         font-size="22" letter-spacing="1">Sat 5 Dec</text>
 </svg>
